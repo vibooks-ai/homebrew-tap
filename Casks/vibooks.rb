@@ -1,13 +1,13 @@
 cask "vibooks" do
-  version "1.6.8"
+  version "1.6.9"
 
   on_arm do
-    sha256 "fce5473433b8d0cce89d97818312cc564d3abfdac047f1d97ffe1acc6c92a1b4"
+    sha256 "cb24d23cae965d28010ce8b31526fe3eb097464ab3c6cb4f038f7343f269d4d5"
     url "https://downloads.vibooks.ai/desktop/stable/#{version}/darwin-aarch64/dmg/Vibooks_#{version}_aarch64.dmg"
   end
 
   on_intel do
-    sha256 "c86de8f514f7c4aa1096093ede3670ad81ee6f4169274e8ab7beead39f9da063"
+    sha256 "ca5406af844930052b6e32b29214da0b0d98de6a1c73c4293a8b5676873b5a37"
     url "https://downloads.vibooks.ai/desktop/stable/#{version}/darwin-x86_64/dmg/Vibooks_#{version}_x64.dmg"
   end
 
