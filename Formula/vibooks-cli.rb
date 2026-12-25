@@ -4,25 +4,25 @@ class VibooksCli < Formula
 
   on_macos do
     on_arm do
-      url "https://downloads.vibooks.ai/cli/stable/1.5.2/darwin-aarch64/vibooks-cli.tar.gz"
-      sha256 "a1b4ff4aab1e89f087907e146af9247a0056ddc1177bdfcaa6c68358d7741011"
+      url "https://downloads.vibooks.ai/cli/stable/1.5.3/darwin-aarch64/vibooks-cli.tar.gz"
+      sha256 "c08432c4d69d46e9d657e17496aad8e9bbc5005b63d1e62a7a0af8efc189adf5"
     end
 
     on_intel do
-      url "https://downloads.vibooks.ai/cli/stable/1.5.2/darwin-x86_64/vibooks-cli.tar.gz"
-      sha256 "c030cd6f21da24ee0df0f382e0dbdb324439096bf2e8a73d8ce8cd326d9c59f9"
+      url "https://downloads.vibooks.ai/cli/stable/1.5.3/darwin-x86_64/vibooks-cli.tar.gz"
+      sha256 "5a21cd48267753a9c00981fce0becba4c3d060d6bc53cb4bd88ec9b09198c740"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://downloads.vibooks.ai/cli/stable/1.5.2/linux-aarch64/vibooks-cli.tar.gz"
-      sha256 "a61dd4afb363f934143c81adc3c1c5a3040b06bb2d8637f600f2ce2967a52ce9"
+      url "https://downloads.vibooks.ai/cli/stable/1.5.3/linux-aarch64/vibooks-cli.tar.gz"
+      sha256 "fdbb5e731072e7707a4039cbdacc67583ac9dacb0fcbba4b11fdd8c9b4289a2f"
     end
 
     on_intel do
-      url "https://downloads.vibooks.ai/cli/stable/1.5.2/linux-x86_64/vibooks-cli.tar.gz"
-      sha256 "445196525677c32bc400fbc9ac26f97226953602d849ff1e58e6978c9544ae97"
+      url "https://downloads.vibooks.ai/cli/stable/1.5.3/linux-x86_64/vibooks-cli.tar.gz"
+      sha256 "e2a5d35cf7d7d132ba7f299e1d3b3db6463209cf8b0e0b8cda6367e2fc9c2fd4"
     end
   end
 
